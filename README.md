@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:050505,45:6b0000,100:ff1a1a&height=240&section=header&text=UNKNOWN%20BUILDER&fontSize=54&fontColor=ff2a2a&animation=twinkling&fontAlignY=40&desc=//%20no%20strings.%20no%20limits.%20only%20curiosity.&descAlignY=62&descSize=16&descColor=c0c0c0" width="100%" alt="Unknown Builder banner"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=22&duration=2800&pause=900&color=c0c0c0A&background=00000000&center=true&vCenter=true&width=750&height=50&lines=%3E+initializing+curiosity...;%3E+learning+something+new+today...;%3E+%E2%88%AB+integrating+ideas...+d%2Fdx+differentiating+problems...;%3E+solving+logic+puzzles+for+fun...;%3E+building+in+silence...;%3E+there+are+no+strings+on+me." alt="Terminal typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=22&duration=2800&pause=900&color=ff1a1a&background=00000000&center=true&vCenter=true&width=750&height=50&lines=%3E+initializing+curiosity...;%3E+learning+something+new+today...;%3E+%E2%88%AB+integrating+ideas...+d%2Fdx+differentiating+problems...;%3E+solving+logic+puzzles+for+fun...;%3E+building+in+silence...;%3E+there+are+no+strings+on+me." alt="Terminal typing animation" />
 </a>
 
 </div>
